@@ -1,6 +1,6 @@
 ### About Me
 
-Over time, my responsibilities as a Data Analyst have expanded to include analytics engineering, as well as aspects of data engineering. I am currently a Senior Product Data Analyst at CompanyCam.
+Over time, my responsibilities as a Data Analyst have expanded to include aspects of analytics engineering, as well as data engineering. I am currently a Senior Product Data Analyst at CompanyCam.
 
 Please visit my [LinkedIn](https://www.linkedin.com/in/katieshaffer/) for details on my background and experience.
 
